@@ -52,4 +52,4 @@ Proje dosyaları önemli noktalar
 
 İletişim
 
-Daha fazla özellik veya Windows Forms .exe isteğiniz varsa belirtin, ekleyip README ve docker-compose konfigurasyonunu güncellerim.
+yucelalicandan@hotmail.com
